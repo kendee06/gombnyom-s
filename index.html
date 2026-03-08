@@ -50,7 +50,7 @@ const timerDisplay = document.getElementById('timer');
 let score = 0;
 let timeLeft = 30;
 
-// Véletlenszerű pozíció a gombnak
+
 function moveTarget() {
   const maxX = gameArea.clientWidth - target.clientWidth;
   const maxY = gameArea.clientHeight - target.clientHeight;
@@ -60,14 +60,14 @@ function moveTarget() {
   target.style.top = y + 'px';
 }
 
-// Kattintás esemény
+
 target.addEventListener('click', () => {
   score++;
   scoreDisplay.textContent = 'Pont: ' + score;
   moveTarget();
 });
 
-// Időzítő
+
 const timer = setInterval(() => {
   timeLeft--;
   timerDisplay.textContent = 'Idő: ' + timeLeft;
@@ -78,9 +78,10 @@ const timer = setInterval(() => {
   }
 }, 1000);
 
-// Kezdeti pozíció
+
 moveTarget();
 </script>
 
 </body>
+
 </html>
